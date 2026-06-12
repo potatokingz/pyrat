@@ -3,8 +3,8 @@ title PotatoKing Pyrat Builder - Setup
 setlocal EnableDelayedExpansion
 
 set "CURRENT_VERSION=v1.2.0"
-set "UPDATE_URL=https://pyrat.site/version"
-set "WEBSITE_URL=https://pyrat.site"
+set "UPDATE_URL=https://pyrat.potatoking.net/version"
+set "WEBSITE_URL=https://pyrat.potatoking.net"
 
 cls
 color 0B
