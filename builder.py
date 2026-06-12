@@ -136,7 +136,7 @@ class PyratBuilderApp(QMainWindow):
         self._set_app_icon()
 
     def init_ui(self):
-        credits_label = QLabel("Developed by PotatoKing | https://pyrat.site")
+        credits_label = QLabel("Developed by PotatoKing | https://pyrat.potatoking.net")
         credits_label.setFont(QFont("Segoe UI", 10))
         credits_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         credits_label.setStyleSheet("color: #7a7a85; margin-bottom: 15px;")
